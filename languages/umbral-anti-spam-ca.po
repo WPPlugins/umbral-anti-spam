@@ -1,0 +1,105 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Umbral Anti-Spam 1.0.1\n"
+"PO-Revision-Date: 2026-12-29 11:00+0100\n"
+"Last-Translator: Programador Web\n"
+"Language-Team: Programador Web\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: umbral-anti-spam\n"
+
+msgid "Guest comments"
+msgstr "Comentaris de visitants"
+
+msgid "Public registration"
+msgstr "Registre públic"
+
+msgid "Password reset requests"
+msgstr "Recuperació de contrasenya"
+
+msgid "Please complete the Umbral check again before submitting the form."
+msgstr "Torna a completar la verificació d’Umbral abans d’enviar el formulari."
+
+msgid "Settings saved."
+msgstr "S’han desat els canvis."
+
+msgid "No changes were saved. Check your keys, HTTPS address and selected forms."
+msgstr "No s’han desat els canvis. Revisa les claus, l’adreça HTTPS i els formularis seleccionats."
+
+msgid "Create a free key pair for each section you want to protect. Use this site address in your Umbral account."
+msgstr "Crea un parell de claus gratuïtes per a cada secció que vulguis protegir. Fes servir aquesta adreça al compte d’Umbral."
+
+msgid "Set the site address to HTTPS."
+msgstr "Configura l’adreça del lloc amb HTTPS."
+
+msgid "Get free keys"
+msgstr "Obtén les claus gratuïtes"
+
+msgid "Umbral privacy notice"
+msgstr "Privadesa d’Umbral"
+
+msgid "On protected forms, Umbral loads a challenge in the browser. Your server sends Umbral the keys and a single-use token to verify it. Failed checks block the submission."
+msgstr "Als formularis protegits, Umbral carrega el repte al navegador. El servidor envia a Umbral les claus i un comprovant d’un sol ús per validar-lo. Si la verificació falla, es bloqueja l’enviament."
+
+msgid "Leave a saved private key blank to keep it. To remove both keys, uncheck the box and clear both fields."
+msgstr "Deixa en blanc la clau privada per conservar la que ja tens. Per esborrar totes dues claus, desmarca la casella i buida els dos camps."
+
+msgid "Enable protection"
+msgstr "Activa la protecció"
+
+msgid "Public key"
+msgstr "Clau pública"
+
+msgid "Private key"
+msgstr "Clau privada"
+
+msgid "Key saved"
+msgstr "Clau desada"
+
+msgid "Try the CAPTCHA"
+msgstr "Prova el CAPTCHA"
+
+msgid "Choose which forms to protect"
+msgstr "Tria quins formularis vols protegir"
+
+msgid "Settings"
+msgstr "Opcions"
+
+msgid "Applies to all Contact Form 7 forms."
+msgstr "S’aplica a tots els formularis de Contact Form 7."
+
+msgid "Unavailable on Multisite"
+msgstr "No disponible en multilloc"
+
+msgid "Umbral Pro (optional)"
+msgstr "Umbral Pro (opcional)"
+
+msgid "Buy or manage a licence"
+msgstr "Compra o gestiona la llicència"
+
+msgid "Compare plans and pricing"
+msgstr "Consulta els plans i els preus"
+
+msgid "All form checks are free. Pro adds network risk signals for one domain, with manual monthly renewal. It requires a separate PHP client on your server."
+msgstr "La protecció dels formularis és gratuïta. Pro afegeix senyals de risc de xarxa per a un domini, amb renovació mensual manual. Cal instal·lar un client PHP a part al servidor."
+
+msgid "In your Umbral account, choose the domain and request validation before paying."
+msgstr "Al compte d’Umbral, tria el domini i sol·licita’n la validació abans de pagar."
+
+msgid "Private keys are encrypted with your WordPress authentication salt. If you change it, enter the keys again."
+msgstr "Les claus privades es xifren amb la clau d’autenticació del WordPress. Si la canvies, torna a introduir-les."
+
+msgid "How to manage keys and visitor data"
+msgstr "Gestió de claus i dades dels visitants"
+
+msgid "Free CAPTCHA"
+msgstr "CAPTCHA gratuït"
+
+msgid "Deactivate the standalone Umbral plugin before using Umbral Anti-Spam."
+msgstr "Desactiva l’extensió independent d’Umbral abans de fer servir Umbral Anti-Spam."
+
+msgid "Reduce spam in comments, registration, password resets and Contact Form 7 with a free visual or audio CAPTCHA."
+msgstr "Redueix el correu brossa als comentaris, al registre, al restabliment de contrasenyes i al Contact Form 7 amb un CAPTCHA gratuït d’imatge o àudio."

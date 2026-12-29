@@ -1,0 +1,105 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Umbral Anti-Spam 1.0.1\n"
+"PO-Revision-Date: 2026-12-29 11:00+0100\n"
+"Last-Translator: Programador Web\n"
+"Language-Team: Programador Web\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: umbral-anti-spam\n"
+
+msgid "Guest comments"
+msgstr "Comentarios de visitantes"
+
+msgid "Public registration"
+msgstr "Registro público"
+
+msgid "Password reset requests"
+msgstr "Recuperación de contraseña"
+
+msgid "Please complete the Umbral check again before submitting the form."
+msgstr "Vuelve a completar la verificación de Umbral antes de enviar el formulario."
+
+msgid "Settings saved."
+msgstr "Cambios guardados."
+
+msgid "No changes were saved. Check your keys, HTTPS address and selected forms."
+msgstr "No se han guardado los cambios. Revisa las claves, la dirección HTTPS y los formularios seleccionados."
+
+msgid "Create a free key pair for each section you want to protect. Use this site address in your Umbral account."
+msgstr "Crea un par de claves gratuitas por cada sección que quieras proteger. Usa esta dirección en tu cuenta de Umbral."
+
+msgid "Set the site address to HTTPS."
+msgstr "Configura la dirección del sitio con HTTPS."
+
+msgid "Get free keys"
+msgstr "Obtener claves gratis"
+
+msgid "Umbral privacy notice"
+msgstr "Privacidad de Umbral"
+
+msgid "On protected forms, Umbral loads a challenge in the browser. Your server sends Umbral the keys and a single-use token to verify it. Failed checks block the submission."
+msgstr "En los formularios protegidos, Umbral carga el reto en el navegador. Tu servidor envía a Umbral las claves y un comprobante de un solo uso para validarlo. Si falla la verificación, se bloquea el envío."
+
+msgid "Leave a saved private key blank to keep it. To remove both keys, uncheck the box and clear both fields."
+msgstr "Deja en blanco la clave privada para conservar la que ya tienes. Para borrar ambas claves, desmarca la casilla y vacía los dos campos."
+
+msgid "Enable protection"
+msgstr "Activar protección"
+
+msgid "Public key"
+msgstr "Clave pública"
+
+msgid "Private key"
+msgstr "Clave privada"
+
+msgid "Key saved"
+msgstr "Clave guardada"
+
+msgid "Try the CAPTCHA"
+msgstr "Probar el CAPTCHA"
+
+msgid "Choose which forms to protect"
+msgstr "Elige qué formularios proteger"
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "Applies to all Contact Form 7 forms."
+msgstr "Se aplica a todos los formularios de Contact Form 7."
+
+msgid "Unavailable on Multisite"
+msgstr "No disponible en multisitio"
+
+msgid "Umbral Pro (optional)"
+msgstr "Umbral Pro (opcional)"
+
+msgid "Buy or manage a licence"
+msgstr "Comprar o gestionar la licencia"
+
+msgid "Compare plans and pricing"
+msgstr "Ver planes y precios"
+
+msgid "All form checks are free. Pro adds network risk signals for one domain, with manual monthly renewal. It requires a separate PHP client on your server."
+msgstr "La protección de los formularios es gratuita. Pro añade señales de riesgo de red para un dominio, con renovación mensual manual. Requiere instalar un cliente PHP aparte en tu servidor."
+
+msgid "In your Umbral account, choose the domain and request validation before paying."
+msgstr "En tu cuenta de Umbral, elige el dominio y solicita su validación antes de pagar."
+
+msgid "Private keys are encrypted with your WordPress authentication salt. If you change it, enter the keys again."
+msgstr "Las claves privadas se cifran con la clave de autenticación de WordPress. Si la cambias, vuelve a introducirlas."
+
+msgid "How to manage keys and visitor data"
+msgstr "Gestión de claves y datos de visitantes"
+
+msgid "Free CAPTCHA"
+msgstr "CAPTCHA gratuito"
+
+msgid "Deactivate the standalone Umbral plugin before using Umbral Anti-Spam."
+msgstr "Desactiva el plugin independiente de Umbral antes de usar Umbral Anti-Spam."
+
+msgid "Reduce spam in comments, registration, password resets and Contact Form 7 with a free visual or audio CAPTCHA."
+msgstr "Reduce el spam en comentarios, registros, recuperación de contraseñas y Contact Form 7 con un CAPTCHA gratuito de imagen o audio."

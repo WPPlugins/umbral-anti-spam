@@ -1,0 +1,36 @@
+.umbral-admin {max-width:1080px; color:#25352f}
+.umbral-admin .umbral-start, .umbral-admin .umbral-pro {
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;
+    padding:20px 24px; gap:16px 28px; border:1px solid #c3c4c7; background:#fff;
+}
+.umbral-admin .umbral-start {margin:16px 0 24px; border-inline-start:4px solid #c44a20; background:#f9fbf5}
+.umbral-admin .umbral-start > div:first-child, .umbral-admin .umbral-pro > div:first-child {flex:1 1 420px; min-width:0}
+.umbral-admin .umbral-start h2, .umbral-admin .umbral-pro h2 {margin:0; display:flex; gap:10px; align-items:center}
+.umbral-admin .umbral-start i {
+    width:24px; height:24px; display:inline-block; background:repeating-linear-gradient(90deg,currentColor 0 10%,transparent 10% 22%);
+    clip-path:polygon(0 27%,51% 0,100% 24%,100% 74%,51% 100%,0 76%);
+}
+.umbral-admin .umbral-start p, .umbral-admin .umbral-pro p {margin:7px 0; max-width:76ch}
+.umbral-admin .umbral-start code {display:inline-block; max-width:100%; overflow-wrap:anywhere; box-sizing:border-box}
+.umbral-admin .umbral-links {display:flex; flex-direction:column; align-items:center; gap:10px; max-width:100%}
+.umbral-admin .umbral-links .button {display:inline-flex; align-items:center; gap:6px; white-space:normal; padding:4px 12px}
+.umbral-admin .umbral-links .dashicons {font-size:16px; height:16px; width:16px}
+.umbral-admin .umbral-grid, .umbral-admin .umbral-fields {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px}
+.umbral-admin fieldset {margin:0; min-width:0; border:1px solid #c3c4c7; padding:18px 20px; background:white}
+.umbral-admin .umbral-row {display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:15px}
+.umbral-admin h3 {margin:0; font-size:15px; line-height:1.35}
+.umbral-admin .umbral-check {display:inline-flex; align-items:center; gap:4px}
+.umbral-admin .umbral-check input {margin:0 3px 0 0}
+.umbral-admin .umbral-fields label {display:block; min-width:0}
+.umbral-admin .umbral-fields input {display:block; width:100%; margin:5px 0 0; min-height:34px}
+.umbral-admin .description {margin:9px 0 0; font-size:12px}
+.umbral-admin summary {color:#135e96; cursor:pointer; text-decoration:underline; width:fit-content}
+.umbral-admin details p {max-width:90ch}
+.umbral-admin p.submit {margin:16px 0 20px; padding:0}
+.umbral-admin .umbral-pro {margin-bottom:20px}
+@media (max-width:1120px) {.umbral-admin .umbral-grid {grid-template-columns:1fr}}
+@media (max-width:560px) {
+    .umbral-admin .umbral-fields {grid-template-columns:1fr}
+    .umbral-admin .umbral-start, .umbral-admin .umbral-pro, .umbral-admin fieldset {padding:16px}
+    .umbral-admin .umbral-links {align-items:flex-start}
+}
